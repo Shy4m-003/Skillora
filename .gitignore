@@ -1,0 +1,26 @@
+# Maven build output
+target/
+
+# Logs
+*.log
+
+# Env files
+.env
+.env.*
+
+# OS files
+.DS_Store
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Eclipse (just in case)
+.project
+.classpath
+.settings/
+
+# Temporary files
+*.tmp
+*.swp
